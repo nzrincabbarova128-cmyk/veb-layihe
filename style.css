@@ -1,0 +1,345 @@
+/* Hamisini sıfırlayır */
+*{
+    margin:0;
+    padding:0;
+    font-family:sans-serif;
+}
+
+body{
+    display:flex;
+    background:#020817;
+    color:#ffffff;
+}
+
+.sidebar{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    width:320px;
+    height:100vh; 
+    background:#091124;
+    border-right:1px solid #1d283d;
+    position:fixed;
+    top:0;
+    left:0;
+}
+
+.sidebar-header{
+    padding:28px 24px;
+    border-bottom:1px solid #1d283d;
+}
+
+.nezrin-container{
+    display:flex;
+    align-items:center;
+    gap:15px; 
+}
+
+.nezrin-icon{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:52px;
+    height:52px;
+    border-radius:14px;
+    font-size:24px;
+    background:#00bfff;
+    color:#ffffff;
+}
+
+.nezrin-containe h2{
+    font-size:22px;
+}
+
+.nezrin-containe p{
+    color:#94a3b8;
+    margin-top:5px;
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin:20px 18px;
+}
+
+.menu a{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    padding:18px 20px;
+    border-radius:18px;
+    text-decoration:none;
+    color:#94a3b8;
+    font-size:19px;
+    transition:0.3s; /* Hover keçidi yumşaq olur */
+}
+
+.menu a:hover{
+    background:#0f1c34;
+    color:#ffffff;
+}
+
+.menu .active{
+    background:#0f1c34;
+    border:2px solid #ffffff;
+    color:#00bfff;
+}
+
+.sidebar-footer{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:28px 22px;
+    border-top:1px solid #1d283d;
+}
+
+.user-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    font-weight:bold;
+    font-size:18px;
+    background:linear-gradient(135deg,#8b5cf6,#ff2ebd);/* İki rəngin keçidi */
+}
+
+.sidebar-footer p{
+    color:#94a3b8;
+    margin-top:4px;
+}
+
+.main-content{
+    margin-left:320px;
+    width:calc(100% - 320px);/* Sidebar çıxılandan sonra qalan eni tutur */
+}
+
+.container{
+    padding:40px;
+}
+
+.sevinc-container h1{
+    font-size:55px;
+}
+
+.sevinc-container p{
+    color:#94a3b8;
+    font-size:25px;
+    margin-top:14px;
+    margin-bottom:35px;
+}
+
+.panel{
+    background:linear-gradient(to right,#091124,#09152b); /* Soldan sağa tünd rəng keçidi verir */
+    border:1px solid #1d283d;
+    border-radius:28px;
+    padding:35px;
+    margin-bottom:35px;
+}
+
+.score-container{
+    display:flex;
+    align-items:center;
+    gap:22px;
+    margin-bottom:55px;
+}
+
+.shield{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    font-size:35px;
+    background:#00c46a;
+}
+
+.score-container h2{
+    font-size:64px;
+}
+
+.score-container span{
+    color:#94a3b8;
+    font-size:28px;
+}
+
+
+.security-flex{
+    display:flex;
+    flex-wrap:wrap;
+    gap:45px;
+}
+
+.security-item{
+    display:flex;
+    gap:14px;
+    width:calc((100% - 90px) / 3);/* 3 sütun görünməsi üçün eni bölürük */
+}
+
+.security-item i{
+    font-size:25px;
+    margin-top:4px;
+}
+
+.security-item h3{
+    font-size:20px;
+}
+
+.security-item p{
+    margin-top:6px;
+    color:#94a3b8;
+    font-size:18px;
+}
+
+.nezrin-title{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    font-size:34px;
+    margin-bottom:30px;
+}
+
+.threat{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:30px 0;
+    border-bottom:1px solid #1d283d;
+}
+
+.threat:last-child{
+    border-bottom:none;
+}
+
+.threat h3{
+    font-size:20px;
+}
+
+.threat p{
+    margin-top:14px;
+    color:#94a3b8;
+    font-size:18px;
+}
+
+.threat i{
+    color:#9ca3af;
+    font-size:28px;
+}
+
+.badge{
+    margin-left:10px;
+    display:inline-block;
+    padding:8px 14px;
+    border-radius:8px;
+    font-size:16px;
+}
+
+
+.high{
+    background:#3a2a12;
+    color:#ff9800;
+}
+
+
+.medium{
+    background:#3f3512;
+    color:#ffd000;
+}
+
+
+.critical{
+    background:#3a1515;
+    color:#ff5c5c;
+}
+
+
+.blocked{
+    background:#10352a;
+    color:#00ff99;
+}
+
+.Vulnerabilities{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:35px 0;
+    border-bottom:1px solid #1d283d;
+}
+
+.Vulnerabilities:last-child{
+    border-bottom:none;
+}
+
+.Vulnerabilities h3{
+    font-size:20px;
+}
+
+.cve{
+    background:#334155;
+    color:#cbd5e1;
+    padding:7px 12px;
+    border-radius:7px;
+    margin-left:10px;
+}
+
+.medium-text{
+    color:#ffd000;
+    margin-top:12px;
+    font-size:20px;
+}
+
+.high-text{
+    color:#ff9800;
+    margin-top:12px;
+    font-size:20px;
+}
+
+.critical-text{
+    color:#ff5c5c;
+    margin-top:12px;
+    font-size:20px;
+}
+
+button{
+    border:none;
+    border-radius:10px;
+    padding:12px 24px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+.patching-button{
+    background:#102847;
+    color:#60a5fa;
+}
+
+.pending-button{
+    background:#3b3310;
+    color:#ffd000;
+}
+
+.resolved-button{
+    background:#10352a;
+    color:#00ff99;
+}
+
+.green{
+    color:#00ff99;
+}
+
+.yellow{
+    color:#ffd000;
+}
+
+.red{
+    color:#ff5c5c;
+}

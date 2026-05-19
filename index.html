@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberLab Security</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="sidebar-header">
+      <div class="nezrin-container">
+        <div class="nezrin-icon">
+          <i class="fa-solid fa-lock"></i>
+        </div>
+        <div>
+          <h2>CyberLab</h2>
+          <p>Security Portal</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="menu">
+      <a href="#"><i class="fa-solid fa-wave-square"></i> Dashboard</a>
+      <a href="#"><i class="fa-solid fa-terminal"></i> Lab Instances</a>
+      <a href="#" class="active"><i class="fa-solid fa-shield-halved"></i> Security</a>
+      <a href="#"><i class="fa-solid fa-triangle-exclamation"></i> Threats</a>
+      <a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+    </div>
+    
+    <div class="sidebar-footer">
+      <div class="user-container">AD</div>
+      <div>
+        <h3>Admin User</h3>
+        <p>admin@cyberlab.io</p>
+      </div>
+    </div>
+  </div>
+->
+  <div class="main-content">
+    <div class="container">
+      
+      <div class="sevinc-container">
+        <h1>Security Center</h1>
+        <p>Monitor and manage security across all lab instances</p>
+      </div>
+
+      <section class="panel">
+        <div class="score-container">
+          <div class="shield">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <div>
+            <h2>94%</h2>
+            <span>Overall Security Score</span>
+          </div>
+        </div>
+        
+        <div class="security-flex">
+          <div class="security-item">
+            <i class="fa-solid fa-circle-check green"></i>
+            <div>
+              <h3>Firewall Status</h3>
+              <p>Active</p>
+            </div>
+          </div>
+          <div class="security-item">
+            <i class="fa-solid fa-circle-check green"></i>
+            <div>
+              <h3>SSL Certificates</h3>
+              <p>Valid</p>
+            </div>
+          </div>
+          <div class="security-item">
+            <i class="fa-solid fa-circle-check green"></i>
+            <div>
+              <h3>Intrusion Detection</h3>
+              <p>Active</p>
+            </div>
+          </div>
+          <div class="security-item">
+            <i class="fa-solid fa-triangle-exclamation yellow"></i>
+            <div>
+              <h3>Port Scanning</h3>
+              <p>Warning</p>
+            </div>
+          </div>
+          <div class="security-item">
+            <i class="fa-solid fa-circle-check green"></i>
+            <div>
+              <h3>Malware Scanner</h3>
+              <p>Active</p>
+            </div>
+          </div>
+          <div class="security-item">
+            <i class="fa-solid fa-circle-check green"></i>
+            <div>
+              <h3>VPN Tunnels</h3>
+              <p>Secure</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2 class="nezrin-title">
+          <i class="fa-solid fa-triangle-exclamation red"></i> Recent Threats
+        </h2>
+        
+        <div class="threat">
+          <div>
+            <h3>Brute Force Attack <span class="badge high">high</span> <span class="badge blocked">Blocked</span></h3>
+            <p>Source: 45.142.215.123 • 5 min ago</p>
+          </div>
+          <i class="fa-regular fa-eye"></i>
+        </div>
+        
+        <div class="threat">
+          <div>
+            <h3>SQL Injection Attempt <span class="badge critical">critical</span> <span class="badge blocked">Blocked</span></h3>
+            <p>Source: 103.42.58.199 • 18 min ago</p>
+          </div>
+          <i class="fa-regular fa-eye"></i>
+        </div>
+        
+        <div class="threat">
+          <div>
+            <h3>Port Scan <span class="badge medium">medium</span> <span class="badge blocked">Blocked</span></h3>
+            <p>Source: 192.168.1.45 • 1 hour ago</p>
+          </div>
+          <i class="fa-regular fa-eye"></i>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2 class="nezrin-title">
+          <i class="fa-solid fa-lock yellow"></i> Vulnerabilities
+        </h2>
+        
+        <div class="Vulnerabilities">
+          <div>
+            <h3>Outdated SSH Version <span class="cve">CVE-2024-1234</span></h3>
+            <p class="medium-text">Severity: medium</p>
+          </div>
+          <button class="patching-buttun">Patching</button>
+        </div>
+        
+        <div class="Vulnerabilities">
+          <div>
+            <h3>Weak Password Policy</h3>
+            <p class="high-text">Severity: high</p>
+          </div>
+          <button class="pending-button">Pending</button>
+        </div>
+        
+        <div class="Vulnerabilities">
+          <div>
+            <h3>Exposed Admin Panel</h3>
+            <p class="critical-text">Severity: critical</p>
+          </div>
+          <button class="resolved-button">Resolved</button>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+</body>
+</html>
